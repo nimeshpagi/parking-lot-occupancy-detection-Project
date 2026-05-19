@@ -1,0 +1,4 @@
+Total Slots: 69
+Vacant Slots: 15
+Occupied Slots: 54
+Availability: 21%
